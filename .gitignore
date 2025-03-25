@@ -33,3 +33,10 @@ gradleExp/
 
 .run/
 .java-version
+
+build/
+.gradle/
+.idea/
+*.iml
+.env
+.DS_Store
